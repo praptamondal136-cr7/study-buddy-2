@@ -1,0 +1,149 @@
+
+.floating-ai-button {
+  position: fixed;
+  z-index: 150;
+  right: 25px;
+  bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  padding: 10px 15px 10px 10px;
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  color: var(--inverse-text);
+  background: var(--inverse);
+  text-decoration: none;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.24);
+  cursor: pointer;
+  transition:
+    width 0.25s ease,
+    padding 0.25s ease,
+    gap 0.25s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.floating-ai-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+}
+
+.floating-ai-button:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 4px;
+}
+
+.floating-ai-icon {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+}
+
+.floating-ai-label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  white-space: nowrap;
+}
+
+.floating-ai-label strong {
+  font-size: 12px;
+}
+
+.floating-ai-label small {
+  font-size: 10px;
+  opacity: 0.7;
+}
+
+.floating-ai-sparkle {
+  flex-shrink: 0;
+  margin-left: 4px;
+  opacity: 0.8;
+}
+
+/* Dashboard: always show the complete button */
+
+.floating-ai-button.dashboard-mode {
+  min-width: 205px;
+}
+
+/* Other pages: show only a small dot */
+
+.floating-ai-button.compact-mode {
+  width: 46px;
+  height: 46px;
+  padding: 3px;
+  gap: 0;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.floating-ai-button.compact-mode .floating-ai-icon {
+  width: 38px;
+  height: 38px;
+  border: 0;
+  border-radius: 50%;
+}
+
+.floating-ai-button.compact-mode .floating-ai-label,
+.floating-ai-button.compact-mode .floating-ai-sparkle {
+  display: none;
+}
+
+/* Expand on hover or keyboard focus */
+
+.floating-ai-button.compact-mode:hover,
+.floating-ai-button.compact-mode:focus-visible {
+  width: 205px;
+  height: auto;
+  padding: 10px 15px 10px 10px;
+  gap: 11px;
+  border-radius: 17px;
+  overflow: visible;
+}
+
+.floating-ai-button.compact-mode:hover .floating-ai-icon,
+.floating-ai-button.compact-mode:focus-visible .floating-ai-icon {
+  width: 39px;
+  height: 39px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+}
+
+.floating-ai-button.compact-mode:hover .floating-ai-label,
+.floating-ai-button.compact-mode:focus-visible .floating-ai-label {
+  display: flex;
+}
+
+.floating-ai-button.compact-mode:hover .floating-ai-sparkle,
+.floating-ai-button.compact-mode:focus-visible .floating-ai-sparkle {
+  display: block;
+}
+
+@media (max-width: 700px) {
+  .floating-ai-button {
+    right: 15px;
+    bottom: 16px;
+  }
+
+  .floating-ai-button.dashboard-mode {
+    min-width: 0;
+  }
+
+  .floating-ai-button.compact-mode:hover,
+  .floating-ai-button.compact-mode:focus-visible {
+    width: 190px;
+  }
+}
+
+@media (max-width: 420px) {
+  .floating-ai-label small {
+    display: none;
+  }
+}

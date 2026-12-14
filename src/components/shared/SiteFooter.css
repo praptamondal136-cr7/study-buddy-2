@@ -1,0 +1,116 @@
+.site-footer {
+  width: 100%;
+  padding: 30px 36px 18px;
+  border-top: 1px solid color-mix(in srgb, currentColor 14%, transparent);
+  color: inherit;
+}
+
+.site-footer-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.site-footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: inherit;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 750;
+  letter-spacing: -0.4px;
+}
+
+.site-footer-logo {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  border-radius: 11px;
+}
+
+.site-footer-credit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.site-footer-credit strong {
+  font-weight: 750;
+}
+
+.site-footer-assisted {
+  opacity: 0.58;
+  font-size: 12px;
+}
+
+.site-footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.site-footer-socials a {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  color: inherit;
+  border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  border-radius: 50%;
+  opacity: 0.75;
+  transition: opacity 180ms ease, background 180ms ease, transform 180ms ease;
+}
+
+.site-footer-socials a:hover {
+  opacity: 1;
+  background: color-mix(in srgb, currentColor 9%, transparent);
+  transform: translateY(-2px);
+}
+
+.site-footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+  padding-top: 16px;
+  border-top: 1px solid color-mix(in srgb, currentColor 10%, transparent);
+  font-size: 10px;
+  letter-spacing: 1.1px;
+  opacity: 0.55;
+}
+
+@media (max-width: 640px) {
+  .site-footer {
+    padding: 25px 18px 16px;
+  }
+
+  .site-footer-main {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .site-footer-credit {
+    order: 2;
+  }
+
+  .site-footer-socials {
+    order: 3;
+  }
+
+  .site-footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    font-size: 9px;
+    letter-spacing: 0.7px;
+  }
+}
